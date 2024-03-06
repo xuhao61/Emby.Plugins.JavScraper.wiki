@@ -1,0 +1,1 @@
+https://github.com/xuhao61/Emby.Plugins.JavScraper.wiki.git
